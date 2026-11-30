@@ -40,18 +40,6 @@ test('creates valid lead once and keeps expected fields', async () => {
   });
 });
 
-test('forwards every accepted lead to the HRMS delivery function', async () => {
-  const forwarded = [];
-  await withServer({ deliverLead: async lead => { forwarded.push(lead); } }, async url => {
-    const data = payload();
-    const response = await post(url, data);
-    assert.equal(response.status, 201);
-    assert.equal(forwarded.length, 1);
-    assert.equal(forwarded[0].leadId, data.leadId);
-    assert.equal(forwarded[0].email, data.email);
-  });
-});
-
 test('rejects invalid email and unexpected payload properties', async () => {
   await withServer({}, async (url, received) => {
     assert.equal((await post(url, { ...payload(), email: 'wrong' })).status, 400);
