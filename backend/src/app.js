@@ -5,7 +5,17 @@ import { rateLimit } from 'express-rate-limit';
 import { validateLead } from './validation.js';
 import { createHash } from 'node:crypto';
 
-export function createApp({ insertLead, checkDatabase, allowedOrigins, rateLimitMax = 30, otpRequired = false, verifyOtpAccessToken }) {
+function logLeadFailure(stage, error) {
+  // Keep credentials and lead contents out of logs while making the failed
+  // integration stage visible to the server operator.
+  console.error(`Website lead ${stage} failed`, {
+    code: error?.code ?? error?.cause?.code ?? 'UNKNOWN',
+    name: error?.name ?? 'Error',
+    status: error?.status,
+  });
+}
+
+export function createApp({ insertLead, checkDatabase, allowedOrigins, rateLimitMax = 30, otpRequired = false, verifyOtpAccessToken, deliverLead = async () => ({ skipped: true }) }) {
   if (otpRequired && typeof verifyOtpAccessToken !== 'function') {
     throw new Error('MSG91 verifier is required when OTP enforcement is enabled.');
   }
@@ -107,8 +117,10 @@ export function createApp({ insertLead, checkDatabase, allowedOrigins, rateLimit
       try {
         const { otpAccessToken: _unused, ...lead } = result.data;
         const { created } = await insertLead(lead);
+        await deliverLead(lead);
         return res.status(created ? 201 : 200).json({ success: true, leadId: lead.leadId, duplicate: !created });
-      } catch {
+      } catch (error) {
+        logLeadFailure('OTP processing', error);
         redeemedTokens.delete(fingerprint); // allow retry after transient DB failures
         return res.status(503).json({ success: false, message: 'Enquiry service is temporarily unavailable.' });
       }
@@ -116,6 +128,7 @@ export function createApp({ insertLead, checkDatabase, allowedOrigins, rateLimit
     try {
       const { otpAccessToken: _unused, ...lead } = result.data;
       const { created } = await insertLead(lead);
+      await deliverLead(lead);
       return res.status(created ? 201 : 200).json({
         success: true,
         leadId: result.data.leadId,
@@ -123,7 +136,7 @@ export function createApp({ insertLead, checkDatabase, allowedOrigins, rateLimit
       });
     } catch (err) {
       // Never include database details, SQL or connection strings in public responses.
-      console.error('Lead database insert failed', err instanceof Error ? err.name : 'UnknownError');
+      logLeadFailure('persistence or HRMS delivery', err);
       return res.status(503).json({ success: false, message: 'Enquiry service is temporarily unavailable.' });
     }
   });
