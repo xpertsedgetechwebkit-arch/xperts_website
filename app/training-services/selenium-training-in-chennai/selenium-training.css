@@ -1,0 +1,48 @@
+/* Selenium page styling only. Reuses Web Development premium design without altering shared CSS. */
+.wd-page.se-page .se-track-grid .wd-strip-card { min-height: 185px; }
+.wd-page.se-page .se-syllabus-grid .wd-pillar-card { display: flex; flex-direction: column; }
+.wd-page.se-page .se-syllabus-grid .wd-pillar-card ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.se-page .se-syllabus-grid .wd-pillar-card li { min-width: 0; }
+.wd-page.se-page .se-project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.wd-page.se-page .se-project-grid .wd-project-card { min-height: 239px; }
+.wd-page.se-page .se-framework-layout { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(280px, 1fr); align-items: stretch; gap: 22px; }
+.wd-page.se-page .se-framework-steps { display: grid; gap: 14px; }
+.wd-page.se-page .se-framework-steps article { border: 1px solid var(--wd-border); border-radius: 17px; display: flex; gap: 19px; padding: 23px 26px; align-items: flex-start; background: linear-gradient(130deg, #1a211a, #111511); }
+.wd-page.se-page .se-framework-steps article > span { border-radius: 11px; background: rgba(34,197,94,.1); border: 1px solid rgba(34,197,94,.18); display: grid; flex: none; place-items: center; width: 40px; height: 40px; color: #a3e7b3; font-size: .8rem; font-family: var(--font-space-mono), monospace; font-weight: 700; }
+.wd-page.se-page .se-framework-steps h3 { font-size: 1.04rem; font-weight: 720; line-height: 1.45; }
+.wd-page.se-page .se-framework-steps p { font-size: .89rem; color: var(--wd-muted); line-height: 1.75; margin-top: 8px; }
+.wd-page.se-page .se-framework-aside { border: 1px solid rgba(34,197,94,.22); border-radius: 20px; padding: 35px 31px; background: radial-gradient(ellipse at 10% 0%, rgba(34,197,94,.12), transparent 65%), linear-gradient(145deg, #1b261d, #101511); }
+.wd-page.se-page .se-framework-aside > svg { color: #90ecae; display: block; margin-bottom: 28px; }
+.wd-page.se-page .se-framework-aside h3 { font-size: clamp(1.4rem, 2.25vw, 1.8rem); font-weight: 740; letter-spacing: -.025em; line-height: 1.3; margin-top: 19px; }
+.wd-page.se-page .se-framework-aside p { font-size: .93rem; color: var(--wd-muted); line-height: 1.8; margin-top: 17px; margin-bottom: 24px; }
+.wd-page.se-page .se-careers-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(290px, 1fr); gap: 22px; align-items: stretch; }
+.wd-page.se-page .se-careers-layout .wd-career-box h3 { font-size: 1.45rem; font-weight: 720; margin-bottom: 9px; }
+.wd-page.se-page .se-salary-box { padding: 34px 29px; border-radius: 20px; border: 1px solid var(--wd-border); background: linear-gradient(150deg, #1b261c, #111511); }
+.wd-page.se-page .se-salary-box > svg { color: #92e8ae; }
+.wd-page.se-page .se-salary-box h3 { font-weight: 750; font-size: 1.27rem; line-height: 1.45; margin-top: 24px; }
+.wd-page.se-page .se-salary-box p { color: var(--wd-muted); line-height: 1.8; font-size: .91rem; margin-top: 14px; margin-bottom: 24px; }
+.wd-page.se-page .se-course-card { overflow: hidden; border: 1px solid var(--wd-border); border-radius: 20px; display: grid; grid-template-columns: minmax(0, 1.28fr) minmax(290px, .9fr); background: linear-gradient(145deg, #182018, #101411); }
+.wd-page.se-page .se-course-table { overflow-x: auto; }
+.wd-page.se-page .se-course-table table { border-collapse: collapse; width: 100%; }
+.wd-page.se-page .se-course-table :is(th,td) { border-bottom: 1px solid var(--wd-border); padding: 16px 24px; line-height: 1.55; text-align: left; font-size: .87rem; }
+.wd-page.se-page .se-course-table tr:last-child :is(th,td) { border: 0; }
+.wd-page.se-page .se-course-table th { color: #9ee4b2; width: 41%; font-weight: 600; }
+.wd-page.se-page .se-course-table td { color: #e1e9e3; }
+.wd-page.se-page .se-course-cta { padding: 32px; border-left: 1px solid var(--wd-border); background: rgba(34,197,94,.035); }
+.wd-page.se-page .se-course-cta > svg { color: #8ee7a8; }
+.wd-page.se-page .se-course-cta h3 { font-size: 1.35rem; font-weight: 730; margin-top: 22px; line-height: 1.35; }
+.wd-page.se-page .se-course-cta p { color: var(--wd-muted); line-height: 1.8; font-size: .9rem; margin-top: 13px; margin-bottom: 23px; }
+@media (max-width: 960px) {
+  .wd-page.se-page .se-framework-layout, .wd-page.se-page .se-careers-layout, .wd-page.se-page .se-course-card { grid-template-columns: 1fr; }
+  .wd-page.se-page .se-syllabus-grid .wd-pillar-card ul { grid-template-columns: 1fr; }
+  .wd-page.se-page .se-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wd-page.se-page .se-course-cta { border-left: none; border-top: 1px solid var(--wd-border); }
+}
+@media (max-width: 640px) {
+  .wd-page.se-page .se-project-grid { grid-template-columns: 1fr; }
+  .wd-page.se-page .se-framework-steps article { padding: 21px 18px; gap: 14px; }
+  .wd-page.se-page .se-framework-aside, .wd-page.se-page .se-salary-box, .wd-page.se-page .se-course-cta { padding: 24px 20px; }
+  .wd-page.se-page .se-course-table :is(th,td) { padding: 14px; font-size: .82rem; }
+  .wd-page.se-page .se-course-table th { width: 43%; }
+  .wd-page.se-page .se-course-cta .wd-primary { width: 100%; }
+}
