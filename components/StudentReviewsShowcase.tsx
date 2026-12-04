@@ -247,47 +247,20 @@ const offerCards = [
 ]
 
 function OfferLetterGallery() {
-  const [selected, setSelected] = useState<(typeof offerCards)[number] | null>(null)
-  useEffect(() => {
-    if (!selected) return
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setSelected(null)
-    }
-    const previousOverflow = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.body.style.overflow = previousOverflow
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [selected])
-
   return (
-    <>
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {offerCards.map((offer) => (
-          <article key={offer.number} className="group overflow-hidden rounded-2xl border border-primary/15 bg-[#131914] p-3 transition-colors hover:border-primary/40 sm:p-4">
-            <button type="button" onClick={() => setSelected(offer)} aria-label={`View ${offer.heading} offer image ${offer.number}`} className="block w-full rounded-xl text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
-              <div className="relative aspect-[3/4] overflow-hidden rounded-xl bg-white">
-                <Image src={offer.image} alt={`${offer.heading} offer letter image ${offer.number}; selected personal details obscured`} fill sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 23vw" className="object-contain transition-transform duration-300 group-hover:scale-[1.02]" />
-              </div>
-              <h3 className="mt-4 text-sm font-semibold leading-6 text-foreground">{offer.heading}</h3>
-              <p className="mt-1 text-xs text-muted-foreground">{offer.note} · View image</p>
-            </button>
-          </article>
-        ))}
-      </div>
-      <AnimatePresence>
-        {selected && (
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onMouseDown={(event) => { if (event.target === event.currentTarget) setSelected(null) }} role="presentation" className="fixed inset-0 z-[250] flex items-center justify-center bg-black/90 p-4 backdrop-blur-lg">
-            <motion.div initial={{ scale: 0.96, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.96, opacity: 0 }} role="dialog" aria-modal="true" aria-label={`${selected.heading} offer letter`} className="flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-primary/30 bg-[#101510]">
-              <div className="flex items-center justify-between gap-3 px-4 py-3"><p className="truncate text-sm font-semibold text-foreground">{selected.heading}</p><button type="button" autoFocus onClick={() => setSelected(null)} aria-label="Close offer letter" className="rounded-full border border-white/20 p-2 text-white hover:bg-white/10"><X size={18}/></button></div>
-              <div className="min-h-0 overflow-y-auto bg-[#0b0f0c] p-2 text-center"><Image src={selected.image} alt={`${selected.heading} offer letter image`} width={1080} height={1650} sizes="(max-width: 768px) 95vw, 720px" className="mx-auto h-auto max-w-full" /></div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </>
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {offerCards.map((offer) => (
+        <article key={offer.number} className="group overflow-hidden rounded-2xl border border-primary/15 bg-[#131914] p-3 transition-colors hover:border-primary/40 sm:p-4">
+          <div className="block w-full rounded-xl text-left">
+            <div className="relative aspect-[3/4] overflow-hidden rounded-xl bg-white">
+              <Image src={offer.image} alt={`${offer.heading} offer letter image ${offer.number}; selected personal details obscured`} fill sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 23vw" className="object-contain transition-transform duration-300 group-hover:scale-[1.02]" />
+            </div>
+            <h3 className="mt-4 text-sm font-semibold leading-6 text-foreground">{offer.heading}</h3>
+            <p className="mt-1 text-xs text-muted-foreground">{offer.note}</p>
+          </div>
+        </article>
+      ))}
+    </div>
   )
 }
 
