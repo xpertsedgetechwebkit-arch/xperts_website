@@ -150,8 +150,8 @@ export default function Hero() {
           <motion.a
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
-            href="#services"
-            onClick={(e) => { e.preventDefault(); document.querySelector('#services')?.scrollIntoView({ behavior: 'smooth' }) }}
+            href="#courses"
+            onClick={(e) => { e.preventDefault(); document.querySelector('#courses')?.scrollIntoView({ behavior: 'smooth' }) }}
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold brand-gradient text-background glow-green text-sm md:text-base"
           >
             Explore Programs <ArrowRight size={16} />
