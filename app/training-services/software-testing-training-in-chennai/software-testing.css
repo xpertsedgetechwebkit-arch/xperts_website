@@ -1,0 +1,50 @@
+/* Software Testing page: all refinements remain scoped to this route. */
+.wd-page.st-page .st-track-grid .wd-strip-card { min-height: 180px; }
+.wd-page.st-page .st-syllabus-grid .wd-pillar-card { display: flex; flex-direction: column; }
+.wd-page.st-page .st-syllabus-grid .wd-pillar-card ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.st-page .st-syllabus-grid .wd-pillar-card li { min-width: 0; }
+.wd-page.st-page .st-practice-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.wd-page.st-page .st-practice-grid .wd-project-card { min-height: 235px; }
+.wd-page.st-page .st-comparison-card { border-radius: 18px; overflow-x: auto; border: 1px solid var(--wd-border); background: linear-gradient(140deg, #161c16, #101410); }
+.wd-page.st-page .st-comparison-card table { width: 100%; border-collapse: collapse; min-width: 520px; text-align: left; }
+.wd-page.st-page .st-comparison-card th { width: 50%; padding: 22px 27px; color: #a1e7b4; font-size: 1rem; font-weight: 750; background: rgba(34,197,94,.08); }
+.wd-page.st-page .st-comparison-card th:first-child { border-right: 1px solid var(--wd-border); }
+.wd-page.st-page .st-comparison-card td { padding: 20px 27px; color: #d0ded4; line-height: 1.65; font-size: .9rem; border-top: 1px solid var(--wd-border); }
+.wd-page.st-page .st-comparison-card td:first-child { border-right: 1px solid var(--wd-border); }
+.wd-page.st-page .st-comparison-card tr:hover td { background: rgba(34,197,94,.035); }
+.wd-page.st-page .st-path-note { display: flex; align-items: flex-start; gap: 17px; margin: 25px auto 0; padding: 22px 26px; max-width: 920px; border-radius: 15px; border: 1px solid rgba(34,197,94,.19); background: rgba(34,197,94,.05); }
+.wd-page.st-page .st-path-note > svg { color: #80db9d; flex: none; margin-top: 3px; }
+.wd-page.st-page .st-path-note h3 { font-size: 1.05rem; font-weight: 720; }
+.wd-page.st-page .st-path-note p { margin-top: 8px; color: var(--wd-muted); line-height: 1.75; font-size: .9rem; }
+.wd-page.st-page .st-salary-note { margin-top: 27px; }
+.wd-page.st-page .st-option { display: flex; align-items: flex-start; gap: 17px; border: 1px solid rgba(240,253,244,.09); border-radius: 14px; background: rgba(255,255,255,.02); padding: 19px; margin-bottom: 15px; }
+.wd-page.st-page .st-option > svg { color: #81dca4; flex: none; margin-top: 4px; }
+.wd-page.st-page .st-option h3 { font-weight: 700; font-size: 1rem; }
+.wd-page.st-page .st-option p { color: var(--wd-muted); margin-top: 7px; font-size: .875rem; line-height: 1.7; }
+.wd-page.st-page .st-details-card { border: 1px solid var(--wd-border); border-radius: 20px; overflow: hidden; background: linear-gradient(145deg, #171e17, #111511); }
+.wd-page.st-page .st-details-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); }
+.wd-page.st-page .st-details-grid > div { padding: 31px 27px; border-right: 1px solid var(--wd-border); }
+.wd-page.st-page .st-details-grid > div:last-child { border-right: 0; }
+.wd-page.st-page .st-details-grid svg { color: #81dca4; }
+.wd-page.st-page .st-details-grid h3 { margin-top: 16px; font-size: 1.05rem; font-weight: 750; }
+.wd-page.st-page .st-details-grid p { margin-top: 9px; color: var(--wd-muted); line-height: 1.75; font-size: .9rem; }
+.wd-page.st-page .st-details-footer { padding: 24px 27px; border-top: 1px solid var(--wd-border); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.wd-page.st-page .st-details-footer > span { display: inline-flex; align-items: center; gap: 10px; color: #bfd2c4; font-size: .89rem; }
+.wd-page.st-page .st-details-footer > span svg { flex: none; color: #81dca4; }
+.wd-page.st-page .st-details-footer > a { flex: none; }
+@media (max-width: 959px) {
+  .wd-page.st-page .st-syllabus-grid .wd-pillar-card ul { grid-template-columns: 1fr; }
+  .wd-page.st-page .st-practice-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .wd-page.st-page .st-details-grid { grid-template-columns: 1fr; }
+  .wd-page.st-page .st-details-grid > div { border-right: 0; border-bottom: 1px solid var(--wd-border); }
+  .wd-page.st-page .st-details-grid > div:last-child { border-bottom: 0; }
+  .wd-page.st-page .st-details-footer { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 639px) {
+  .wd-page.st-page .st-practice-grid { grid-template-columns: 1fr; }
+  .wd-page.st-page .st-path-note { padding: 19px; }
+  .wd-page.st-page .st-option { padding: 17px; }
+  .wd-page.st-page .st-details-grid > div { padding: 24px 19px; }
+  .wd-page.st-page .st-details-footer { padding: 22px 19px; }
+  .wd-page.st-page .st-details-footer > a { width: 100%; }
+}

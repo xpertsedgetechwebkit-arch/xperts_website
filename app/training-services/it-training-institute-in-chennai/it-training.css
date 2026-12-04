@@ -1,0 +1,32 @@
+/* IT Training page: all refinements are scoped beneath the existing
+   XpertsEdge Web Development design system. No shared/global CSS is changed. */
+.wd-page.itp-page .itp-card-divider {
+  color: #a4b5a8;
+  font-size: .6875rem;
+  letter-spacing: .09em;
+  font-weight: 600;
+  border-top: 1px solid var(--wd-border);
+  padding-top: 17px;
+}
+.wd-page.itp-page .wd-course-card > p { margin-bottom: 22px; }
+.wd-page.itp-page .wd-course-card ul { flex: 1; align-content: start; }
+.wd-page.itp-page .wd-stack { min-height: auto; }
+.wd-page.itp-page .itp-program-note { margin-top: 24px; font-size: .875rem; text-align: center; line-height: 1.75; color: var(--wd-muted); }
+.wd-page.itp-page .itp-skills-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.itp-page .itp-skills-list li { min-width: 0; overflow-wrap: anywhere; }
+.wd-page.itp-page .itp-goals-table { min-width: 610px; }
+.wd-page.itp-page .itp-center-action { display: flex; justify-content: center; margin-top: 26px; }
+.wd-page.itp-page .itp-location-section { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 90px); align-items: center; }
+.wd-page.itp-page .itp-location-section h2 { font-size: clamp(1.875rem, 3.1vw, 2.75rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.25; margin-top: 20px; }
+.wd-page.itp-page .itp-location-section p { color: var(--wd-muted); line-height: 1.8; margin-top: 20px; }
+.wd-page.itp-page .itp-location-points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.wd-page.itp-page .itp-location-points span { display: flex; align-items: center; gap: 10px; border: 1px solid var(--wd-border); background: rgba(34,197,94,.035); border-radius: 13px; padding: 16px; font-size: .875rem; font-weight: 500; color: #d3e1d5; }
+.wd-page.itp-page .itp-location-points svg { color: #88d49a; flex: none; }
+@media (max-width: 959px) {
+  .wd-page.itp-page .itp-skills-list { grid-template-columns: 1fr; }
+  .wd-page.itp-page .itp-location-section { grid-template-columns: 1fr; }
+}
+@media (max-width: 639px) {
+  .wd-page.itp-page .itp-location-points { grid-template-columns: 1fr; }
+  .wd-page.itp-page .itp-goals-table { min-width: 530px; }
+}

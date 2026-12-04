@@ -1,0 +1,23 @@
+/* Java Full Stack page refinements: the existing Web Development CSS supplies the
+   XpertsEdge design system. Only additions scoped to this dedicated page live here. */
+.wd-page.jfs-page .jfs-syllabus-grid { align-items: stretch; }
+.wd-page.jfs-page .jfs-syllabus-grid .wd-pillar-card { display: flex; flex-direction: column; }
+.wd-page.jfs-page .jfs-syllabus-grid .wd-pillar-card ul { margin-bottom: 0; }
+.wd-page.jfs-page .jfs-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.jfs-page .jfs-career-panel { max-width: 1000px; margin-inline: auto; }
+.wd-page.jfs-page .jfs-career-panel .wd-role-tags { margin-bottom: 30px; }
+.wd-page.jfs-page .jfs-career-message { display: flex; align-items: flex-start; gap: 18px; padding: 25px; border-radius: 16px; border: 1px solid rgba(34,197,94,.18); background: rgba(34,197,94,.045); }
+.wd-page.jfs-page .jfs-career-message > svg { color: #85d29b; flex: none; margin-top: 4px; }
+.wd-page.jfs-page .jfs-career-message h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.5; }
+.wd-page.jfs-page .jfs-career-message p { color: var(--wd-muted); line-height: 1.75; margin-top: 12px; }
+.wd-page.jfs-page .jfs-section-footnote { text-align: center; margin-top: 26px; color: var(--wd-muted); font-size: .875rem; }
+.wd-page.jfs-page .wd-pillar-card ul { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.wd-page.jfs-page .wd-pillar-card li { min-width: 0; }
+.wd-page.jfs-page .wd-end-section { border-top: 1px solid rgba(240,253,244,.055); }
+@media (max-width: 959px) {
+  .wd-page.jfs-page .wd-pillar-card ul { grid-template-columns: 1fr; }
+}
+@media (max-width: 639px) {
+  .wd-page.jfs-page .jfs-project-grid { grid-template-columns: 1fr; }
+  .wd-page.jfs-page .jfs-career-message { flex-direction: column; padding: 20px; }
+}

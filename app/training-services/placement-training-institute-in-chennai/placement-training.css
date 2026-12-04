@@ -1,0 +1,69 @@
+/* Placement Training landing page: all additions scoped to its own route. */
+.wd-page.placement-page .pt-hero-board { overflow: visible; }
+.wd-page.placement-page .pt-board-body { padding: 23px 22px 27px; display: grid; gap: 11px; }
+.wd-page.placement-page .pt-board-title { display: grid; gap: 6px; margin-bottom: 9px; }
+.wd-page.placement-page .pt-board-title small { color: #86e19c; letter-spacing: .095em; font: 600 .6875rem var(--font-space-mono), monospace; }
+.wd-page.placement-page .pt-board-title strong { color: #e4f2e8; font-size: 1.13rem; line-height: 1.35; letter-spacing: -.02em; }
+.wd-page.placement-page .pt-board-row { display: flex; align-items: center; gap: 12px; padding: 14px 12px; border-radius: 13px; background: linear-gradient(115deg, rgba(31,47,35,.8), rgba(21,28,24,.82)); border: 1px solid rgba(240,253,244,.09); }
+.wd-page.placement-page .pt-board-row > span { font: 600 .69rem var(--font-space-mono), monospace; color: #91a99a; }
+.wd-page.placement-page .pt-board-row > svg:nth-of-type(1) { color: #92e5a7; flex: none; }
+.wd-page.placement-page .pt-board-row > svg:last-of-type { margin-left: auto; color: #88ce9c; flex: none; opacity: .8; }
+.wd-page.placement-page .pt-board-row > div { display: grid; gap: 3px; min-width: 0; }
+.wd-page.placement-page .pt-board-row strong { font-size: .84rem; color: #e2efe5; font-weight: 650; line-height: 1.4; }
+.wd-page.placement-page .pt-board-row small { color: #a4b5a8; font-size: .72rem; line-height: 1.5; }
+.wd-page.placement-page .pt-benefits-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.wd-page.placement-page .pt-benefits-grid .wd-benefit { padding: 24px 20px; }
+.wd-page.placement-page .pt-benefits-grid .wd-benefit h3 { margin-top: 17px; }
+.wd-page.placement-page .pt-syllabus-grid .wd-pillar-card { display: flex; flex-direction: column; }
+.wd-page.placement-page .pt-syllabus-grid .wd-pillar-card ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.placement-page .pt-syllabus-grid .wd-pillar-card li { min-width: 0; }
+.wd-page.placement-page .pt-course-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.wd-page.placement-page .pt-course-grid .wd-project-card { min-height: 245px; }
+.wd-page.placement-page .pt-interview-grid { display: grid; gap: 18px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.wd-page.placement-page .pt-interview-card { border: 1px solid var(--wd-border); border-radius: 18px; background: linear-gradient(145deg, #172019, #101410); padding: 25px 21px; min-width: 0; }
+.wd-page.placement-page .pt-interview-card .pt-step-number { display: inline-flex; padding: 6px 10px; border: 1px solid rgba(132,204,22,.17); background: rgba(132,204,22,.06); border-radius: 9px; color: #b5df9d; font: 650 .75rem var(--font-space-mono), monospace; }
+.wd-page.placement-page .pt-interview-card > svg { display: block; margin-top: 25px; color: #8bdfa7; }
+.wd-page.placement-page .pt-interview-card h3 { font-size: 1.08rem; font-weight: 680; line-height: 1.4; margin-top: 17px; }
+.wd-page.placement-page .pt-interview-card p { color: var(--wd-muted); line-height: 1.75; font-size: .87rem; margin-top: 10px; }
+.wd-page.placement-page .pt-interview-note { display: flex; gap: 14px; margin-top: 21px; padding: 20px 22px; border: 1px solid rgba(34,197,94,.17); background: rgba(34,197,94,.045); border-radius: 16px; align-items: flex-start; }
+.wd-page.placement-page .pt-interview-note svg { color: #9be1ae; flex: none; }
+.wd-page.placement-page .pt-interview-note p { color: #c2d2c6; font-size: .89rem; line-height: 1.75; }
+.wd-page.placement-page .pt-campus-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0, 1.1fr); gap: 46px; align-items: center; }
+.wd-page.placement-page .pt-campus-copy h2 { font-size: clamp(1.85rem, 3vw, 2.75rem); font-weight: 720; line-height: 1.24; letter-spacing: -.035em; margin-top: 22px; }
+.wd-page.placement-page .pt-campus-copy p { color: var(--wd-muted); line-height: 1.85; margin: 22px 0 27px; }
+.wd-page.placement-page .pt-campus-list h3 { font-size: 1.36rem; font-weight: 690; margin-bottom: 10px; }
+.wd-page.placement-page .pt-campus-list .wd-audience-row strong { font-size: .93rem; }
+.wd-page.placement-page .pt-criteria-grid { display: grid; gap: 15px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.placement-page .pt-criteria-card { display: flex; align-items: flex-start; gap: 17px; border: 1px solid var(--wd-border); background: linear-gradient(130deg, #1b211b, #101510); border-radius: 15px; padding: 23px 22px; }
+.wd-page.placement-page .pt-criteria-card > span { width: 40px; height: 40px; display: grid; place-items: center; flex: none; border-radius: 10px; background: rgba(34,197,94,.09); color: #95e7ac; border: 1px solid rgba(34,197,94,.15); font: 650 .76rem var(--font-space-mono), monospace; }
+.wd-page.placement-page .pt-criteria-card h3 { font-size: 1.03rem; font-weight: 700; }
+.wd-page.placement-page .pt-criteria-card p { color: var(--wd-muted); font-size: .9rem; line-height: 1.75; margin-top: 6px; }
+.wd-page.placement-page .pt-fee-note { margin-top: 26px; padding: 25px; border: 1px solid rgba(34,197,94,.21); border-radius: 19px; background: radial-gradient(circle at top left, rgba(34,197,94,.11), transparent 55%), #141a15; display: flex; align-items: center; gap: 22px; }
+.wd-page.placement-page .pt-fee-note > svg { color: #a4e4ac; flex: none; }
+.wd-page.placement-page .pt-fee-note > div { flex: 1; min-width: 0; }
+.wd-page.placement-page .pt-fee-note h3 { font-weight: 700; font-size: 1.15rem; }
+.wd-page.placement-page .pt-fee-note p { color: var(--wd-muted); font-size: .88rem; line-height: 1.75; margin-top: 8px; }
+.wd-page.placement-page .pt-fee-note .wd-secondary { flex: none; }
+.wd-page.placement-page .pt-disclaimer { color: #95ae9d; font-size: .82rem; line-height: 1.7; margin-top: 21px; }
+@media (max-width: 1100px) {
+  .wd-page.placement-page .pt-benefits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wd-page.placement-page .pt-interview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .wd-page.placement-page .pt-syllabus-grid .wd-pillar-card ul { grid-template-columns: 1fr; }
+  .wd-page.placement-page .pt-course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wd-page.placement-page .pt-campus-grid { grid-template-columns: 1fr; gap: 28px; }
+  .wd-page.placement-page .pt-fee-note { align-items: flex-start; flex-wrap: wrap; }
+}
+@media (max-width: 640px) {
+  .wd-page.placement-page .pt-board-body { padding: 19px 13px 22px; }
+  .wd-page.placement-page .pt-board-row { gap: 8px; padding: 12px 9px; }
+  .wd-page.placement-page .pt-board-row > span { font-size: .61rem; }
+  .wd-page.placement-page .pt-board-row > svg:last-of-type { display: none; }
+  .wd-page.placement-page .pt-benefits-grid, .wd-page.placement-page .pt-course-grid, .wd-page.placement-page .pt-interview-grid, .wd-page.placement-page .pt-criteria-grid { grid-template-columns: 1fr; }
+  .wd-page.placement-page .pt-course-grid .wd-project-card { min-height: auto; }
+  .wd-page.placement-page .pt-campus-list { padding: 24px 20px; }
+  .wd-page.placement-page .pt-fee-note { padding: 22px 18px; gap: 14px; }
+  .wd-page.placement-page .pt-fee-note .wd-secondary { width: 100%; }
+  .wd-page.placement-page .pt-criteria-card { padding: 19px 15px; gap: 12px; }
+}

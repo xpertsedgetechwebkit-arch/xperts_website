@@ -1,0 +1,31 @@
+/* MERN Stack page-only refinements. The Web Development CSS supplies the shared
+   XpertsEdge design system; these selectors do not affect any other route. */
+.wd-page.mern-page .mern-tech-card { min-height: 220px; }
+.wd-page.mern-page .mern-tech-header { display: flex; align-items: center; justify-content: space-between; }
+.wd-page.mern-page .mern-tech-header > svg { margin: 0; color: #89dfaa; }
+.wd-page.mern-page .mern-tech-header > span { font-family: var(--font-space-mono), monospace; font-size: 1.4rem; font-weight: 700; line-height: 1; color: rgba(163, 230, 53, .62); }
+.wd-page.mern-page .mern-tech-card > small { font-size: .625rem; letter-spacing: .1em; color: #9bc8a8; font-weight: 650; }
+.wd-page.mern-page .mern-tech-card > p { margin: 0; color: #b0beb4; font-size: .8125rem; line-height: 1.7; }
+.wd-page.mern-page .mern-flow-note { border: 1px solid rgba(34,197,94,.2); background: rgba(34,197,94,.045); color: #c5d7ca; padding: 16px 20px; border-radius: 14px; margin: 25px auto 0; display: flex; align-items: flex-start; gap: 12px; font-size: .875rem; line-height: 1.7; }
+.wd-page.mern-page .mern-flow-note svg { color: #80da99; flex: none; margin-top: 3px; }
+.wd-page.mern-page .mern-flow-note strong { color: #e3f3e7; font-weight: 650; }
+.wd-page.mern-page .mern-syllabus-grid { align-items: stretch; }
+.wd-page.mern-page .mern-syllabus-grid .wd-pillar-card { display: flex; flex-direction: column; }
+.wd-page.mern-page .mern-syllabus-grid .wd-pillar-card ul { margin-bottom: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.mern-page .mern-syllabus-grid .wd-pillar-card li { min-width: 0; }
+.wd-page.mern-page .mern-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.mern-page .mern-section-footnote { text-align: center; color: var(--wd-muted); margin-top: 27px; font-size: .875rem; }
+.wd-page.mern-page .mern-career-note { display: flex; align-items: flex-start; gap: 17px; padding: 22px; border: 1px solid rgba(34,197,94,.15); border-radius: 15px; background: rgba(34,197,94,.045); margin-top: 27px; }
+.wd-page.mern-page .mern-career-note > svg { color: #89dfaa; flex: none; margin-top: 2px; }
+.wd-page.mern-page .mern-career-note h3 { font-size: 1rem; font-weight: 650; line-height: 1.5; }
+.wd-page.mern-page .mern-career-note p { color: var(--wd-muted); font-size: .875rem; line-height: 1.7; margin-top: 9px; }
+.wd-page.mern-page .wd-career-box .wd-role-tags { margin-bottom: 0; }
+.wd-page.mern-page .wd-end-section { border-top: 1px solid rgba(240,253,244,.06); }
+@media (max-width: 959px) {
+  .wd-page.mern-page .mern-syllabus-grid .wd-pillar-card ul { grid-template-columns: 1fr; }
+}
+@media (max-width: 639px) {
+  .wd-page.mern-page .mern-project-grid { grid-template-columns: 1fr; }
+  .wd-page.mern-page .mern-career-note { flex-direction: column; padding: 18px; }
+  .wd-page.mern-page .mern-flow-note { padding: 14px 16px; }
+}

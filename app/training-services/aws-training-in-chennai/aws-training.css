@@ -1,0 +1,53 @@
+/* AWS Training: scoped refinements layered on the existing Web Development design CSS. */
+.wd-page.aws-page .aws-feature-card { min-height: 205px; }
+.wd-page.aws-page .aws-reason-panel { margin-top: 25px; padding: 24px 28px; border-radius: 17px; border: 1px solid rgba(34,197,94,.16); background: rgba(34,197,94,.045); }
+.wd-page.aws-page .aws-reason-panel > div { display: flex; align-items: center; gap: 12px; font-weight: 650; color: #e0f5e7; margin-bottom: 17px; }
+.wd-page.aws-page .aws-reason-panel > div svg { color: #7eda9e; }
+.wd-page.aws-page .aws-reason-panel ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 26px; list-style: none; padding: 0; margin: 0; }
+.wd-page.aws-page .aws-reason-panel li { display: flex; align-items: flex-start; gap: 9px; color: #bdcfc2; font-size: .875rem; line-height: 1.65; }
+.wd-page.aws-page .aws-reason-panel li svg { flex: none; margin-top: 5px; color: #87db9d; }
+.wd-page.aws-page .aws-syllabus-grid { align-items: stretch; }
+.wd-page.aws-page .aws-syllabus-grid .wd-pillar-card { display: flex; flex-direction: column; }
+.wd-page.aws-page .aws-syllabus-grid .wd-pillar-card ul { grid-template-columns: repeat(2, minmax(0,1fr)); margin-bottom: 0; }
+.wd-page.aws-page .aws-syllabus-grid .wd-pillar-card li { min-width: 0; }
+.wd-page.aws-page .aws-practical-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.wd-page.aws-page .aws-practical-grid .wd-project-card:last-child { grid-column: 1 / -1; }
+.wd-page.aws-page .aws-cert-grid .wd-pillar-card { padding-bottom: 36px; }
+.wd-page.aws-page .aws-note { display: flex; justify-content: center; align-items: flex-start; gap: 10px; max-width: 850px; margin: 27px auto 0; text-align: center; font-size: .875rem; color: #b1c3b6; line-height: 1.7; }
+.wd-page.aws-page .aws-note svg { flex: none; margin-top: 4px; color: #8adba2; }
+.wd-page.aws-page .aws-learning-option { display: flex; align-items: flex-start; gap: 18px; border: 1px solid rgba(240,253,244,.08); border-radius: 14px; padding: 19px; background: rgba(255,255,255,.02); margin-bottom: 15px; }
+.wd-page.aws-page .aws-learning-option > svg { color: #7bdfa1; flex: none; margin-top: 4px; }
+.wd-page.aws-page .aws-learning-option h3 { font-size: 1rem; font-weight: 650; }
+.wd-page.aws-page .aws-learning-option p { font-size: .875rem; line-height: 1.75; color: var(--wd-muted); margin-top: 7px; }
+.wd-page.aws-page .aws-salary-note { display: flex; gap: 15px; margin-top: 28px; padding: 22px; border: 1px solid rgba(34,197,94,.15); border-radius: 15px; background: rgba(34,197,94,.05); }
+.wd-page.aws-page .aws-salary-note > svg { color: #85d5a3; flex: none; margin-top: 3px; }
+.wd-page.aws-page .aws-salary-note h3 { font-size: 1rem; font-weight: 650; }
+.wd-page.aws-page .aws-salary-note p { margin-top: 8px; color: var(--wd-muted); font-size: .875rem; line-height: 1.75; }
+.wd-page.aws-page .aws-details-card { border: 1px solid var(--wd-border); border-radius: 20px; background: linear-gradient(145deg,#171d17,#111511); overflow: hidden; }
+.wd-page.aws-page .aws-details-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wd-page.aws-page .aws-detail-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; padding: 20px 28px; border-bottom: 1px solid var(--wd-border); }
+.wd-page.aws-page .aws-detail-row:nth-child(2n+1) { border-right: 1px solid var(--wd-border); }
+.wd-page.aws-page .aws-detail-row span { color: #a4b6aa; font-size: .875rem; }
+.wd-page.aws-page .aws-detail-row strong { color: #e0f2e4; font-size: .875rem; font-weight: 650; text-align: right; }
+.wd-page.aws-page .aws-details-footer { padding: 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.wd-page.aws-page .aws-details-footer > div { max-width: 620px; }
+.wd-page.aws-page .aws-details-footer h3 { font-size: 1.25rem; font-weight: 700; }
+.wd-page.aws-page .aws-details-footer p { margin-top: 8px; color: var(--wd-muted); font-size: .875rem; line-height: 1.75; }
+.wd-page.aws-page .aws-details-footer .wd-primary { flex: none; }
+.wd-page.aws-page .wd-end-section { border-top: 1px solid rgba(240,253,244,.06); }
+@media (max-width: 959px) {
+  .wd-page.aws-page .aws-practical-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .wd-page.aws-page .aws-syllabus-grid .wd-pillar-card ul { grid-template-columns: 1fr; }
+  .wd-page.aws-page .aws-details-footer { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 639px) {
+  .wd-page.aws-page .aws-reason-panel { padding: 18px; }
+  .wd-page.aws-page .aws-reason-panel ul { grid-template-columns: 1fr; }
+  .wd-page.aws-page .aws-practical-grid, .wd-page.aws-page .aws-details-grid { grid-template-columns: 1fr; }
+  .wd-page.aws-page .aws-detail-row { padding: 18px; }
+  .wd-page.aws-page .aws-detail-row:nth-child(2n+1) { border-right: 0; }
+  .wd-page.aws-page .aws-details-footer { padding: 21px 18px; }
+  .wd-page.aws-page .aws-details-footer .wd-primary { width: 100%; }
+  .wd-page.aws-page .aws-salary-note { flex-direction: column; padding: 18px; }
+  .wd-page.aws-page .aws-learning-option { padding: 17px; }
+}
